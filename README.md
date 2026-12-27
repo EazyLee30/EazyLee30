@@ -53,7 +53,7 @@
 <a href="https://github.com/EazyLee30/reberry"><img src="https://raw.githubusercontent.com/EazyLee30/reberry/main/assets/banner.svg" alt="reberry — The keyboard remembers." width="100%"></a>
 <h3>⌨️ <a href="https://github.com/EazyLee30/reberry">reberry</a></h3>
 <p>A BlackBerry Classic restoration journal turned into a reusable agent skill, with practical BB10 recovery, root, SSH and BerryCore notes.</p>
-<p><a href="https://eazylee.xyz/reberry/">Read the field notes ↗</a></p>
+<p><a href="https://eazylee.si/reberry/">Read the field notes ↗</a></p>
 </td>
 </tr>
 </table>
@@ -73,7 +73,7 @@
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/-eazylee.xyz-FF5722?style=flat-square&logo=google-chrome&logoColor=white)](https://eazylee.xyz)
+[![Website](https://img.shields.io/badge/-eazylee.si-FF5722?style=flat-square&logo=google-chrome&logoColor=white)](https://eazylee.si)
 [![Twitter](https://img.shields.io/badge/-@0xEzLee-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://x.com/0xEzLee)
 [![Email](https://img.shields.io/badge/-0xeazylee@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:0xeazylee@gmail.com)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/EazyLee30)
